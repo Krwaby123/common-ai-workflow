@@ -1,0 +1,11 @@
+{
+  "doc-sync-guard": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python -X utf8 hooks/doc_sync_guard.py",
+        "timeout": 10
+      }
+    ]
+  }
+}
